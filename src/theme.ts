@@ -1,0 +1,40 @@
+export const C = {
+  navy: '#0B2B5E',
+  navy2: '#0E3F8C',
+  magenta: '#C2409F',
+  blue: '#1B57C6',
+  blueSoft: '#E4ECFA',
+  sky: '#E8EEF7',
+  canvas: '#F0F2F5',
+  card: '#FFFFFF',
+  line: '#E3E6EB',
+  ink: '#111B21',
+  mut: '#667781',
+  mut2: '#8696A0',
+  ok: '#177A47',
+  okBg: '#DFF3E8',
+  warn: '#B25E09',
+  warnBg: '#FFF0DC',
+  err: '#C7330C',
+  errDeep: '#B42318',
+  errBg: '#FCE9E7',
+  orange: '#F08A1C',
+  orange2: '#EC7A0C',
+  purple: '#7C3AED',
+  rose: '#E11D48',
+  teal: '#5B5BD6',
+  amber: '#D99A00',
+  green: '#25A15A',
+  chatBg: '#E9EDF2',
+  bubbleMe: '#DCE7F8',
+  white: '#FFFFFF',
+  black: '#000000',
+  scrim: 'rgba(6,20,44,0.55)',
+};
+
+export const R = { sm: 8, md: 12, lg: 16, xl: 20, pill: 999 };
+
+export const shadow = {
+  card: { shadowColor: '#0B2B5E', shadowOpacity: 0.08, shadowRadius: 8, shadowOffset: { width: 0, height: 2 }, elevation: 1 },
+  pop: { shadowColor: '#0B2B5E', shadowOpacity: 0.2, shadowRadius: 14, shadowOffset: { width: 0, height: 6 }, elevation: 8 },
+};

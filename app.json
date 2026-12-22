@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "BBC",
+    "slug": "bbc-app",
+    "scheme": "bbc",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#0B2B5E",
+    "splash": { "image": "./assets/splash-icon.png", "resizeMode": "contain", "backgroundColor": "#0B2B5E" },
+    "android": {
+      "package": "com.balsam.bbc",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": ["CAMERA", "ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"],
+      "softwareKeyboardLayoutMode": "resize",
+      "predictiveBackGestureEnabled": false
+    },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.balsam.bbc" },
+    "plugins": [
+      "expo-image",
+      "expo-document-picker",
+      ["expo-image-picker", { "photosPermission": "BBC needs your photos so you can share them and set a profile picture.", "cameraPermission": "BBC needs the camera so you can take photos to share." }],
+      ["expo-location", { "locationWhenInUsePermission": "BBC uses your location only when you choose to share it in the community chat." }]
+    ]
+  }
+}
