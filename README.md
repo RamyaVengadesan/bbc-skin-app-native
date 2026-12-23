@@ -26,3 +26,4 @@ Build an installable APK for the client: `npx eas build -p android --profile pre
 ## Review-stage switches (`src/config.ts`)
 `SHOW_DEMO_LOGINS` (one-tap member/admin) and `DEMO_TOOLS` (expiry preview). Set both to `false` for production.
 Demo logins: `member@bbc.demo / demo123`, `admin@bbc.demo / admin123`. Demo OTP: `123456`.
+"# bbc-skin-app-native" 
